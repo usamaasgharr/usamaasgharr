@@ -1,79 +1,64 @@
-![MasterHead](https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e)
-
 <h1 align="center">Hi 👋, I'm Usama Asghar</h1>
-<h3 align="center">Full Stack Developer | Next.js, NestJS, Node.js, Django, PostgreSQL</h3>
+<h3 align="center">Full Stack Developer | NestJS · Next.js · React Native | AI &amp; RAG Integrations</h3>
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=usamaasgharr&label=Profile%20views&color=0e75b6&style=flat" alt="usamaasgharr" />
+</p>
 
-<p align="left"> 
-<img src="https://komarev.com/ghpvc/?username=usamaasgharr&label=Profile%20views&color=0e75b6&style=flat" alt="usamaasgharr" /> 
+<p align="center">
+  <a href="https://usamaasgharr.vercel.app"><img src="https://img.shields.io/badge/Portfolio-usamaasgharr.vercel.app-8b5cf6?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/usamaasgharr/"><img src="https://img.shields.io/badge/LinkedIn-usamaasgharr-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:usama.asghar005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 💻 Full Stack Developer with experience building **scalable production applications**
-- 🏢 Working as **Software Engineer at Scaylar Technologies**
-- 🚀 Delivered **4+ production-ready full stack applications**
-- ⚡ Experienced with **Next.js, NestJS, Node.js, Django REST Framework**
-- 🔗 Experienced with **GraphQL APIs and third-party integrations like QuickBooks, Stripe, Vapi, Twilio etc**
-- 🗄️ Databases: **PostgreSQL, MongoDB**
+- 💻 Full Stack Developer from Lahore, Pakistan, with **2+ years** building scalable web and mobile products and AI-powered platforms
+- 🏢 **Associate Software Engineer at Scaylar Technologies**, where I've architected and launched **5+ production projects** in pnpm + Turborepo monorepos
+- ⚡ Backends with **NestJS, Node.js and Django REST**, front ends with **Next.js and React Native (Expo)**
+- 🧠 AI features with **RAG on pgvector** and LLMs (OpenAI, Anthropic, Gemini, OpenRouter, ElevenLabs)
+- 🔗 Integrations: **Stripe, Square, QuickBooks, Xero, Zoho, Twilio, Google Maps**
 - 📫 Reach me at **usama.asghar005@gmail.com**
 
 ---
 
-### 🌟 Tech Stack
+### 🛠 Tech Stack
 
-#### 👨‍💻 Languages
-JavaScript (ES6+), TypeScript, Python, PHP, SQL
+**Frontend:** ![React](https://img.shields.io/badge/-React-20232a?logo=react) ![Next.js](https://img.shields.io/badge/-Next.js-000?logo=nextdotjs) ![React Native](https://img.shields.io/badge/-React_Native-20232a?logo=react) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06b6d4?logo=tailwindcss&logoColor=white) ![Redux](https://img.shields.io/badge/-Redux_Toolkit-764abc?logo=redux&logoColor=white)
 
-#### ⚙️ Frameworks & Libraries
-Next.js  
-React.js  
-Node.js  
-NestJS  
-Express.js  
-Django REST Framework  
-Redux Toolkit  
-GraphQL  
-Tailwind CSS  
-ShadCN UI  
+**Backend:** ![NestJS](https://img.shields.io/badge/-NestJS-e0234e?logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000?logo=express) ![Django](https://img.shields.io/badge/-Django-092e20?logo=django&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-e10098?logo=graphql&logoColor=white)
 
-#### 🗄️ Databases
-PostgreSQL  
-MongoDB  
-MySQL  
+**Data & Cloud:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169e1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47a248?logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-dc382d?logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ecf8e?logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232f3e?logo=amazonaws&logoColor=white)
 
-#### 🔗 Integrations
-Stripe  
-Square  
-QuickBooks API  
+**AI & Integrations:** OpenAI · Anthropic · Gemini · OpenRouter · ElevenLabs · RAG / pgvector · Stripe · Twilio · Square · QuickBooks · Zoho
 
-#### 🛠 Tools
-Git  
-Figma  
-WordPress (Gutenberg, Custom Blocks, Plugins)
+**Languages:** TypeScript, JavaScript, Python
+
+---
+
+### 🌟 Featured Projects
+
+| Project | What it is |
+|---|---|
+| **[MindRep](https://mindrep.com/)** | Athlete development platform. An admin CMS with category-isolated knowledge bases (books are embedded and stored in pgvector) generates curricula and sessions, edited via AI chatbots with versioning and published to a React Native app |
+| **Greeta.ai** | SaaS for AI phone audio (IVR, on-hold music) built with NestJS, ElevenLabs, FFmpeg, RBAC and Stripe credit billing |
+| **[FranFinance](https://signarama.com/)** | QuickBooks/Xero financial dashboards with AI insights for Signarama franchises |
+| **[DonutNV](https://donutnv.com/)** | CRM and booking platform with Square payments and Google Maps scheduling |
+| **[Zelfi](https://zelfi.netlify.app/)** | Real-time crypto dashboard on the CoinGecko API |
+
+More at **[usamaasgharr.vercel.app](https://usamaasgharr.vercel.app)**.
 
 ---
 
 ### 💼 What I Do
 
-✅ Build **modern full stack applications**  
-✅ Develop **scalable REST & GraphQL APIs**  
-✅ Create **high-performance Next.js frontends**  
-✅ Integrate **payment systems and external APIs**  
-✅ Design **efficient database architectures**  
-
----
-
-### 🌐 Connect with Me
-
-<p align="left">
-<a href="https://linkedin.com/in/usamaasgharr" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-</p>
+✅ Build **modern full stack applications** and cross-platform mobile apps  
+✅ Develop **scalable REST & GraphQL APIs** with secure auth and RBAC  
+✅ Ship **AI features**: RAG pipelines, knowledge bases and LLM workflows  
+✅ Integrate **payments, accounting and booking APIs**  
+✅ Design **efficient database architectures** with caching  
 
 ---
 
